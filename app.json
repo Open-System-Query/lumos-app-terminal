@@ -1,0 +1,17 @@
+{
+  "id": "terminal",
+  "name": "Terminal",
+  "version": "1.0.0",
+  "category": "Developer",
+  "brandHex": "#1F2937",
+  "permissions": [
+    "SystemProcessControl",
+    "StorageFiles"
+  ],
+  "services": [
+    "ILumosSystemService",
+    "ILumosDisplayService"
+  ],
+  "sdk": "OpenSystemQuery.LUMOS.Sdk >= 1.0.0",
+  "registrar": "LUMOS.App.Terminal.AppModule"
+}
