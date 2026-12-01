@@ -1,6 +1,6 @@
 ﻿# LUMOS-App-Terminal
 
-Interactive Linux command shell application for [LUMOS](https://github.com/Open-System-Query/LUMOS).
+Interactive Linux command shell application for [LUMOS](https://github.com/Open-System-Query/lumos).
 
 [![License: GPL-3.0-only](https://img.shields.io/badge/License-GPL--3.0--only-blue.svg)](LICENSE)
 
